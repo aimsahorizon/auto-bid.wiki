@@ -28,10 +28,31 @@ Think of it as creating your own sandbox 🏖️.
 
 Bring your sandbox to your computer:
 
+1. Cloning:
+
 ```bash
 git clone https://github.com/aimsahorizon/auto-bid.git
 cd project-name
 ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open in browser:
+
+   ```
+   http://localhost:3000
+   ```
+
 
 You’re now inside your copy of the project—welcome aboard! 🎉
 
@@ -51,9 +72,13 @@ git remote add upstream https://github.com/aimsahorizon/auto-bid.git
 Stay updated with:
 
 ```bash
-git pull upstream dev
+git pull upstream
 ```
 
+You should see output like
+```bash
+upstream/main
+```
 ---
 
 ## 4. 🌿 Create a Branch (Don't Touch `main`!)
