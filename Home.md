@@ -35,14 +35,6 @@ Our goal is to revolutionize traditional car buying and selling methods by combi
 3. Streamline the vehicle auction process nationwide.
 4. Demonstrate the application of SDLC and software engineering best practices.
 
-## 📂 Wiki Structure
-
-* [[System Architecture](https://chatgpt.com/c/System-Architecture)](./System-Architecture)
-* [[Features & Modules](https://chatgpt.com/c/Features-and-Modules)](./Features-and-Modules)
-* [[Database Design](https://chatgpt.com/c/Database-Design)](./Database-Design)
-* [[Project Timeline](https://chatgpt.com/c/Project-Timeline)](./Project-Timeline)
-* [[Research & References](https://chatgpt.com/c/Research-and-References)](./Research-and-References)
-
 ## 👩‍💻 Development Team
 
 This project is developed by a team of Software Engineering students as part of their capstone thesis, applying end-to-end **Software Development Life Cycle (SDLC)** methodologies.
