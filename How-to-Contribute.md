@@ -30,10 +30,10 @@ Bring your sandbox to your computer:
 
 1. Cloning:
 
-```bash
-git clone https://github.com/aimsahorizon/auto-bid.git
-cd project-name
-```
+   ```bash
+   git clone https://github.com/aimsahorizon/auto-bid.git
+   cd project-name
+   ```
 
 2. Install dependencies:
 
@@ -71,19 +71,46 @@ git remote add upstream https://github.com/aimsahorizon/auto-bid.git
 
 Stay updated with:
 
-```bash
-git pull upstream
-```
+   ```bash
+   git pull upstream
+   ```
 
-You should see output like
-```bash
-upstream/main
-```
+If there is an update, you should see output like:
+
+   ```bash
+   upstream/main
+   upstream/dev
+   ```
+
+Then run the following command (in main branch):
+
+   ```bash
+   git merge upstream/main
+   ```
+or, in dev branch:
+
+   ```bash
+   git merge upstream/dev
+   ```
+if you are working on a feature branch; then after updating your dev or main, checkout to your branch and run the following:
+   ```bashhttps://github.com/aimsahorizon/auto-bid/wiki/_new
+   git merge dev
+   ```
+or
+   ```bash
+   git merge main
+   ```
+
+Note: 
+- run the fetching and merging on upstream on your local main or dev branches respectively.
+- typically, you only need your own feature branch which would be pushed directly to your fork;
+- make sure to checkout in your local dev branch and update it (with fetch upstream), before creating your new feature branch.
+
 ---
 
 ## 4. 🌿 Create a Branch (Don't Touch `main`!)
 
-We **never** commit directly to `main` or even `dev`. We create **feature branches**.
+We **never** commit directly to `main` or even `dev`. We create **feature branches**. We only use those for fetching updates before creating a new branch.
 
 ### 🧠 Branch Naming Rule:
 
@@ -193,7 +220,7 @@ This avoids merge conflicts before submitting your PR.
 
 ## 🤔 Who Merges to `main`?
 
-Only maintainers can merge into the `main` branch. But don’t worry—**your contributions are still counted** when merged into `dev`.
+Only maintainers can merge into the `main` branch in main repo. But don’t worry—**your contributions are still counted** when merged into `dev`.
 
 ---
 
