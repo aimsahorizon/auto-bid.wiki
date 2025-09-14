@@ -29,7 +29,7 @@ Think of it as creating your own sandbox 🏖️.
 Bring your sandbox to your computer:
 
 ```bash
-git clone https://github.com/nekolaiv/book-coup.git
+git clone https://github.com/aimsahorizon/auto-bid.git
 cd project-name
 ```
 
@@ -42,7 +42,7 @@ You’re now inside your copy of the project—welcome aboard! 🎉
 This keeps your copy in sync with the real one.
 
 ```bash
-git remote add upstream https://github.com/nekolaiv/book-coup.git
+git remote add upstream https://github.com/aimsahorizon/auto-bid.git
 ```
 
 * `origin` = your fork
@@ -184,7 +184,7 @@ We use labels in branch names and commits like:
 * `refactor`: for internal code restructuring
 
 👉 Check out our full guide:
-📘 [Labeling Branches & Commits →](https://github.com/nekolaiv/book-coup/wiki/Git-Branch-and-Commit-Labels-Guide)
+📘 [Labeling Branches & Commits →](https://github.com/aimsahorizon/auto-bid/wiki/Git-Branch-and-Commit-Labels-Guide)
 
 ---
 
